@@ -1,0 +1,261 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Big+Shoulders+Inline:opsz,wght@10..72,100..900&family=Big+Shoulders+Stencil:opsz,wght@10..72,100..900&family=Figtree:ital,wght@0,300..900;1,300..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Karla:ital,wght@0,200..800;1,200..800&family=Lexend+Deca:wght@100..900&family=Outfit:wght@100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Young+Serif&display=swap');
+
+
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: hsl(270, 20%, 96%);
+    font-family: "Rubik", sans-serif;
+}
+.phone1{
+    border-radius: 50px;
+    background-color: white;
+    max-width: 370px;
+    padding: 20px;
+    margin-top: -700px;
+    margin-left: 320px;
+}
+.phone{
+    border-radius: 30px;
+    background-color: hsl(270, 20%, 96%);
+    max-width: 350px;
+    padding: 10px;
+
+    
+}
+.img1{
+    border-radius: 50%;
+    border: 1px solid white;
+    width: 35px;
+    position: relative;
+    top: 20px;
+    margin-left: 18px;
+    margin-right: 10px;
+}
+.btn1{
+    color: hsl(276, 55%, 52%);
+    padding: 10px;
+    text-align: justify;
+    border:none;
+    border-radius: 10px 10px 10px 3px;
+    background-color: hsl(270, 82%, 93%);
+    margin-top: 20px;
+}
+.btn2{
+    color: hsl(276, 55%, 52%);
+    padding: 10px;
+    border:none;
+    text-align: justify;
+    margin-top: 10px;
+    border-radius: 10px 10px 10px 3px;
+    background-color: hsl(270, 82%, 93%);
+    
+}
+.img2{
+    border-radius: 20px;
+    max-width: 60px;
+}
+.img3{
+    border-radius: 20px;
+    max-width: 60px;
+}
+.img4{
+    border-radius: 20px;
+    max-width: 60px;
+}
+.img{
+    margin-left: 150px;
+    margin-top: 20px;
+}
+.btn3{
+   color: hsl(276, 55%, 52%);
+    padding: 10px;
+    text-align: justify;
+    border:none;
+    border-radius: 10px 10px 3px 10px;
+    margin-left: 180px; 
+    background-color: white;
+}
+.btn4{
+    color: hsl(276, 55%, 52%);
+    padding: 10px;
+    margin-top: 10px;
+    border:none;
+    border-radius: 10px 10px 3px 10px;
+    margin-left: 220px; 
+    background-color: white;
+}
+.btn5{
+    color:hsl(276, 55%, 52%);
+    padding: 10px;
+    margin-top: 10px;
+    border:none;
+    border-radius: 10px 10px 10px 3px;
+    text-align: justify;
+    background-color: hsl(270, 82%, 93%);
+}
+.btn6{
+    background: linear-gradient(to right, hsl(293, 100%, 63%), hsl(264, 100%, 61%));
+    color: white;
+    padding: 10px ;
+    margin-top: 10px;
+    border-radius: 15px 15px 15px 5px;
+    width: 250px;
+    border: none;
+}
+.btn7{
+    background: linear-gradient(to right,hsl(293, 100%, 63%), hsl(264, 100%, 61%));
+    color: white;
+    padding: 10px ;
+    margin-top: 10px;
+    border-radius: 15px 15px 15px 5px;
+    width: 250px;
+    border: none;
+    
+}
+.btn9{
+    background-color: hsl(271, 36%, 24%);
+    border-radius: 50%;
+    color: white;
+    margin-left: -50px;
+    width: 30px;
+    font-size: 20px;
+    height: 30px;
+    border: none;
+}
+.btn8{
+    border-radius: 30px;
+    width: 98%;
+    padding: 20px;
+    margin-top: 10px;
+    background-color: white;
+    border: none;
+}
+.msg{
+    
+    margin-left: -150px;
+    color: hsl(206, 6%, 79%);
+}
+.dol{
+    font-size: 24px;
+    margin-left: 40px;
+}
+.upper{
+    background: linear-gradient(to right, hsl(264, 100%, 61%), hsl(293, 100%, 63%));
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+    margin-top: -8px;
+    width: 350px;
+    margin-left: -10px;
+    padding: 10px;
+    
+    
+}
+p{
+    opacity: 50%;
+}
+.mid{
+    margin-left: 780px;
+    margin-top: -500px;
+}
+.attribution{
+    margin-top: 700px;
+}
+h1{
+    color: hsl(271, 36%, 24%);
+}
+.btn{
+    width: 300px;
+    height: 800px;
+    background: linear-gradient(to bottom,hsl(293, 100%, 63%), hsl(264, 100%, 61%));
+    margin-left: -700px;
+    border: none;
+    border-radius: 0 0 150px 150px;
+    margin-top: 80px;
+}
+.btnn{
+    width: 150px;
+    background-color: white;
+    border: none;
+    height: 25px;
+    border-radius: 20px;
+    margin-top: -690px;
+    margin-left: -70px;
+
+}
+.nam{
+    margin-left:70px;
+    color: hsl(276, 100%, 81%);
+    position: relative;
+    top: -8px;
+    left: 15px;
+    font-size: 12px;
+    
+}
+.name{
+    color: white;
+    margin-left: 7px;
+    font-size: 15px;
+
+    
+}
+.br{
+    color: white;
+    font-size: 20px;
+    left: 10px;
+    position: relative;
+    top: 10px;
+    
+}
+ .pt{
+    color: white;
+    font-size: 25px;
+    position: relative;
+    top: -20px;
+    left: 100px;
+    }
+    
+    .bb{
+       color: white;
+    font-size: 25px;
+    position: relative;
+    left: 111px; 
+    top: -10px;
+    
+    }
+    .bt1{
+        width: 25px;
+        height: 25px;
+        border-radius: 50%;
+        background-color: hsl(293, 100%, 63%);
+        border: 1px solid white;
+        margin-left: -235px;
+        position: relative;
+        top: 6px;
+        
+    }
+    .bt2{
+        width: 25px;
+        height: 25px;
+        border-radius: 50%;
+        background-color: hsl(293, 100%, 63%);
+        border: 1px solid white;
+        margin-left: -235px;
+        position: relative;
+        top: 6px;
+    
+        }
+        .min1{
+            margin-left: 40px;
+        }
+        .min{
+            margin-left: 20px;
+        }
+    
+    
+    
